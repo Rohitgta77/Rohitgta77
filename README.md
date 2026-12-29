@@ -1,4 +1,4 @@
-<a href="https://rohitgta77.github.io/games/"><img src="header.svg" alt="Hi, I'm Rohit Gupta. Senior Android engineer: Kotlin, Compose, Flutter, AI" width="100%"></a>
+<a href="https://rohitgta77.github.io/myResume/#road"><img src="journey.svg" alt="Hi, I'm Rohit Gupta, Senior Android engineer. A car drives through my career: Opticode in Kanpur, Divigo in Hyderabad, Amala Earth in Delhi, Adobe in Noida" width="100%"></a>
 
 <div align="center">
 
@@ -21,12 +21,12 @@ Free, no install, on phone and computer. **Tap a game to play it right now.**
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://rohitgta77.github.io/games/mummy.html"><img src="https://rohitgta77.github.io/games/mummy.gif" alt="Mummy Aa Gayi! gameplay: a kid hides the phone when the door opens" width="100%"></a><br>😱 Watch reels in secret. Hide the phone before the door opens, or face the chappal.</td>
-<td width="50%" valign="top"><a href="https://rohitgta77.github.io/games/dhaayn.html"><img src="https://rohitgta77.github.io/games/dhaayn.gif" alt="Dhaayn Dhaayn! gameplay: a filmy gun fight with a boss" width="100%"></a><br>💥 Filmy gun fight. 5 levels, 5 bosses. Shoot, duck, save the chaiwala.</td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="https://rohitgta77.github.io/games/highway.html"><img src="https://rohitgta77.github.io/games/highway.gif" alt="Highway Raja gameplay: a car race through five Indian cities" width="100%"></a><br>🏁 Race from Jaipur to Delhi. 5 cities, 10 levels, 5 cars.</td>
 <td width="50%" valign="top"><a href="https://rohitgta77.github.io/games/kabadi.html"><img src="https://rohitgta77.github.io/games/kabadi.gif" alt="Kabadi Raja gameplay: a scrap trader grows from a jhola to a truck" width="100%"></a><br>🛒 Buy scrap, sell it to factories, grow from a jhola to a truck. In 24 languages.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://rohitgta77.github.io/games/mummy.html"><img src="https://rohitgta77.github.io/games/mummy.gif" alt="Mummy Aa Gayi! gameplay: a kid hides the phone when the door opens" width="100%"></a><br>😱 Watch reels in secret. Hide the phone before the door opens, or face the chappal.</td>
+<td width="50%" valign="top"><a href="https://rohitgta77.github.io/games/dhaayn.html"><img src="https://rohitgta77.github.io/games/dhaayn.gif" alt="Dhaayn Dhaayn! gameplay: a filmy gun fight with a boss" width="100%"></a><br>💥 Filmy gun fight. 5 levels, 5 bosses. Shoot, duck, save the chaiwala.</td>
 </tr>
 </table>
 
@@ -49,16 +49,33 @@ Free, no install, on phone and computer. **Tap a game to play it right now.**
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://play.google.com/store/apps/details?id=com.adobe.photoshop.retail"><img src="photo-editing.svg" alt="Animation: a dull photo turns bright as sliders move" width="100%"></a><br><b><a href="https://play.google.com/store/apps/details?id=com.adobe.photoshop.retail">Adobe Photoshop</a></b> for Android. Photo editing.<br><sub>Kotlin · Jetpack Compose · MVVM · Coroutines · Hilt</sub></td>
-<td width="50%" valign="top"><a href="https://play.google.com/store/apps/details?id=com.adobe.spark.post"><img src="poster-design.svg" alt="Animation: shapes and words make a poster" width="100%"></a><br><b><a href="https://play.google.com/store/apps/details?id=com.adobe.spark.post">Adobe Express</a></b> for Android. Quick, on-brand design.<br><sub>Kotlin · Jetpack Compose · MVVM</sub></td>
+<td width="33%" valign="top"><a href="https://play.google.com/store/apps/details?id=com.adobe.photoshop.retail"><img src="photo-editing.svg" alt="Drawing: a dull photo turns bright" width="100%"></a><br><b><a href="https://play.google.com/store/apps/details?id=com.adobe.photoshop.retail">Adobe Photoshop</a></b><br><sub>Photo editing on Android. Kotlin, Compose, MVVM, Hilt</sub><br><a href="https://github.com/Rohitgta77/photoshop-android-work">What I did</a></td>
+<td width="33%" valign="top"><a href="https://play.google.com/store/apps/details?id=com.adobe.spark.post"><img src="poster-design.svg" alt="Drawing: shapes and words make a poster" width="100%"></a><br><b><a href="https://play.google.com/store/apps/details?id=com.adobe.spark.post">Adobe Express</a></b><br><sub>Quick, on-brand design. Kotlin, Compose, MVVM</sub><br><a href="https://github.com/Rohitgta77/express-android-work">What I did</a></td>
+<td width="33%" valign="top"><a href="https://play.google.com/store/apps/details?id=com.amala.earth"><img src="https://rohitgta77.github.io/myResume/images/amala-earth.svg" alt="Drawing: a shelf of sustainable things" width="100%"></a><br><b><a href="https://play.google.com/store/apps/details?id=com.amala.earth">Amala Earth</a></b><br><sub>Sustainable shopping. Flutter, Shopify, Firebase</sub><br><a href="https://github.com/Rohitgta77/amala-earth-app">What I did</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/Rohitgta77/snap-pe-app"><img src="https://rohitgta77.github.io/myResume/images/snap-pe.svg" alt="Drawing: new orders and a delivery scooter" width="100%"></a><br><b><a href="https://github.com/Rohitgta77/snap-pe-app">Snap Pe</a></b><br><sub>Orders and delivery for shops. Flutter, Firebase</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/Rohitgta77/live-agent-app"><img src="https://rohitgta77.github.io/myResume/images/live-agent.svg" alt="Drawing: a chat with a customer" width="100%"></a><br><b><a href="https://github.com/Rohitgta77/live-agent-app">Live Agent</a></b><br><sub>Team chat with customers. Android, Socket.io</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/Rohitgta77/mygstcafe-work"><img src="https://rohitgta77.github.io/myResume/images/mygstcafe.svg" alt="Drawing: a GST return being filed" width="100%"></a><br><b><a href="https://github.com/Rohitgta77/mygstcafe-work">MyGSTcafe</a></b><br><sub>GST software. ASP.NET, SQL Server</sub></td>
 </tr>
 </table>
 
-<sub>The animations are my own drawings, not screens from the apps.</sub>
+<sub>These pictures are my own drawings, not screens from the apps.</sub>
 
-**Also:** [Amala Earth](https://play.google.com/store/apps/details?id=com.amala.earth), a shopping app for sustainable products. Flutter, Clean Architecture, Shopify, Firebase.
+## 🧑‍🔧 My own projects
 
-**My own open source:** [Desi Bills](https://github.com/Rohitgta77/DesiBillsApp) · [Activity Tracker](https://github.com/Rohitgta77/ActivityTrackerApp) · [Weather](https://github.com/Rohitgta77/weatherApp) · [Grocery Shop](https://github.com/Rohitgta77/GroceryShopApp) · [Chat Builder](https://github.com/Rohitgta77/ChatBuilder) · [Home Automation](https://github.com/Rohitgta77/HomeAutomationSystem)
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/Rohitgta77/GroceryShopApp"><img src="https://rohitgta77.github.io/myResume/images/grocery.jpg" alt="Grocery Shop app screens" width="100%"></a><br><b><a href="https://github.com/Rohitgta77/GroceryShopApp">Grocery Shop</a></b><br><sub>Online grocery store app. Java</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/Rohitgta77/weatherApp"><img src="https://rohitgta77.github.io/myResume/images/weather.jpg" alt="Weather app screens" width="100%"></a><br><b><a href="https://github.com/Rohitgta77/weatherApp">Weather</a></b><br><sub>Live weather, 7 day forecast. Flutter</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/Rohitgta77/HomeAutomationSystem"><img src="https://rohitgta77.github.io/myResume/images/home-automation.jpg" alt="Arduino circuit and a glowing bulb" width="100%"></a><br><b><a href="https://github.com/Rohitgta77/HomeAutomationSystem">Home Automation</a></b><br><sub>Lights and fans from a phone. Arduino</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/Rohitgta77/ActivityTrackerApp"><img src="https://rohitgta77.github.io/myResume/images/activity.jpg" alt="Activity Tracker app screens" width="100%"></a><br><b><a href="https://github.com/Rohitgta77/ActivityTrackerApp">Activity Tracker</a></b><br><sub>Plan exercises, track time. Java</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/Rohitgta77/ChatBuilder"><img src="https://rohitgta77.github.io/myResume/images/chat-builder.gif" alt="Recording: building a chatbot with blocks" width="100%"></a><br><b><a href="https://github.com/Rohitgta77/ChatBuilder">Chat Builder</a></b><br><sub>Drag and drop WhatsApp chatbots. Node.js</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/Rohitgta77/DesiBillsApp"><img src="https://rohitgta77.github.io/myResume/images/desi-bills.svg" alt="Drawing: a shop bill filling up" width="100%"></a><br><b><a href="https://github.com/Rohitgta77/DesiBillsApp">Desi Bills</a></b><br><sub>Desi style bills, easy for older people</sub></td>
+</tr>
+</table>
 
 ## 🛠️ Skills
 
