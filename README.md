@@ -49,8 +49,8 @@ Free, no install, on phone and computer. **Tap a game to play it right now.**
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://play.google.com/store/apps/details?id=com.adobe.photoshop.retail"><img src="photo-editing.svg" alt="Drawing: a dull photo turns bright" width="100%"></a><br><b><a href="https://play.google.com/store/apps/details?id=com.adobe.photoshop.retail">Adobe Photoshop</a></b><br><sub>Photo editing on Android. Kotlin, Compose, MVVM, Hilt</sub><br><a href="https://github.com/Rohitgta77/photoshop-android-work">What I did</a></td>
-<td width="33%" valign="top"><a href="https://play.google.com/store/apps/details?id=com.adobe.spark.post"><img src="poster-design.svg" alt="Drawing: shapes and words make a poster" width="100%"></a><br><b><a href="https://play.google.com/store/apps/details?id=com.adobe.spark.post">Adobe Express</a></b><br><sub>Quick, on-brand design. Kotlin, Compose, MVVM</sub><br><a href="https://github.com/Rohitgta77/express-android-work">What I did</a></td>
+<td width="33%" valign="top"><a href="https://play.google.com/store/apps/details?id=com.adobe.photoshop.retail"><img src="photo-editing.svg" alt="Drawing: a dull photo turns bright" width="100%"></a><br><img src="https://rohitgta77.github.io/myResume/images/icon-photo-editing.svg" width="22" alt=""> <b><a href="https://play.google.com/store/apps/details?id=com.adobe.photoshop.retail">Adobe Photoshop</a></b><br><sub>Photo editing on Android. Kotlin, Compose, MVVM, Hilt</sub><br><a href="https://github.com/Rohitgta77/photoshop-android-work">What I did</a></td>
+<td width="33%" valign="top"><a href="https://play.google.com/store/apps/details?id=com.adobe.spark.post"><img src="poster-design.svg" alt="Drawing: shapes and words make a poster" width="100%"></a><br><img src="https://rohitgta77.github.io/myResume/images/icon-poster-design.svg" width="22" alt=""> <b><a href="https://play.google.com/store/apps/details?id=com.adobe.spark.post">Adobe Express</a></b><br><sub>Quick, on-brand design. Kotlin, Compose, MVVM</sub><br><a href="https://github.com/Rohitgta77/express-android-work">What I did</a></td>
 <td width="33%" valign="top"><a href="https://play.google.com/store/apps/details?id=com.amala.earth"><img src="https://rohitgta77.github.io/myResume/images/amala-earth.svg" alt="Drawing: a shelf of sustainable things" width="100%"></a><br><img src="https://rohitgta77.github.io/myResume/images/logo-amala-earth.png" width="22" alt=""> <b><a href="https://play.google.com/store/apps/details?id=com.amala.earth">Amala Earth</a></b><br><sub>Sustainable shopping. Flutter, Shopify, Firebase</sub><br><a href="https://github.com/Rohitgta77/amala-earth-app">What I did</a></td>
 </tr>
 <tr>
@@ -60,7 +60,7 @@ Free, no install, on phone and computer. **Tap a game to play it right now.**
 </tr>
 </table>
 
-<sub>These pictures are my own drawings, not screens from the apps.</sub>
+<sub>The pictures and the two Adobe app icons are my own drawings, not official logos or screens from the apps.</sub>
 
 ## 🧑‍🔧 My own projects
 
