@@ -21,6 +21,10 @@ Free, no install, on phone and computer. **Tap a game to play it right now.**
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="https://rohitgta77.github.io/games/monsoon.html"><img src="https://rohitgta77.github.io/games/monsoon-preview.jpg" alt="Monsoon GT: a red sports car on a wet coastal road at sunset" width="100%"></a><br>🏎️ Realistic 3D race on a wet ghat road by the sea. 5 rivals.</td>
+<td width="50%" valign="top"><a href="https://rohitgta77.github.io/games/baoli.html"><img src="https://rohitgta77.github.io/games/baoli-preview.jpg" alt="Baoli ka Raaz: a hero with a long red turban in the desert at sunset" width="100%"></a><br>🪔 Swing on a turban through an old stepwell. 10 levels, 2 bosses.</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="https://rohitgta77.github.io/games/highway.html"><img src="https://rohitgta77.github.io/games/highway.gif" alt="Highway Raja gameplay: a car race through five Indian cities" width="100%"></a><br>🏁 Race from Jaipur to Delhi. 5 cities, 10 levels, 5 cars.</td>
 <td width="50%" valign="top"><a href="https://rohitgta77.github.io/games/kabadi.html"><img src="https://rohitgta77.github.io/games/kabadi.gif" alt="Kabadi Raja gameplay: a scrap trader grows from a jhola to a truck" width="100%"></a><br>🛒 Buy scrap, sell it to factories, grow from a jhola to a truck. In 24 languages.</td>
 </tr>
